@@ -92,11 +92,11 @@ def test_committed_manifest_records_phase1_pdfs() -> None:
         "lj78-wiring",
     ]
     assert documents[0].title == (
-        "Lexus IS300 2004 repair manual RM1054U (2JZ-GE VVTi)"
+        "Lexus IS300 2004/2005 mixed repair manual RM1054U/RM1140U (2JZ-GE VVTi)"
     )
     assert documents[1].title == "IS300 engine wiring (EWD451U)"
     assert documents[2].title == "Toyota EWD117F Dec 1990 (LJ7x wiring)"
-    assert documents[0].edition == "RM1054U"
+    assert documents[0].edition == "RM1054U/RM1140U"
     assert documents[1].edition == "EWD451U"
     assert documents[2].edition == "EWD117F"
     assert documents[0].page_count == "1959"
